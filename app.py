@@ -274,6 +274,13 @@ if len(clean_datasets) == len(datasets):
     style_figure(request_fig, "Assessment requests indexed to 2019")
     request_fig.update_layout(legend_title_text="")
     st.plotly_chart(request_fig, use_container_width=True)
+    st.markdown(
+        "**What this shows:** Relative request growth, with 2019 set to 100. "
+        "**Key finding:** By 2024, Hampshire’s index reached 192.9 (+92.9%) and "
+        "England’s 187.6 (+87.6%). **Why it matters:** Comparing indexed growth "
+        "helps monitor demand trends across geographies of different sizes; "
+        "it does not explain what caused them."
+    )
 
     st.subheader("Annual assessment request counts")
     st.caption(
@@ -312,6 +319,14 @@ if len(clean_datasets) == len(datasets):
     style_figure(request_count_fig, "Annual assessment request counts")
     request_count_fig.update_layout(showlegend=False)
     st.plotly_chart(request_count_fig, use_container_width=True)
+    st.markdown(
+        "**What this shows:** Annual request volumes in separate Hampshire and England "
+        "panels. **Key finding:** Hampshire requests rose from 2,038 in 2019 to "
+        "3,932 in 2024; England’s total rose from 82,329 to 154,489. "
+        "**Why it matters:** Absolute volumes help size demand for service "
+        "planning; England includes Hampshire, so the counts are compared, "
+        "not added."
+    )
 
     st.subheader("Plans issued within 20 weeks")
     st.caption(
@@ -335,6 +350,13 @@ if len(clean_datasets) == len(datasets):
     style_figure(timely_fig, "Plans issued within 20 weeks (%)")
     timely_fig.update_layout(legend_title_text="")
     st.plotly_chart(timely_fig, use_container_width=True)
+    st.markdown(
+        "**What this shows:** The annual share of issued plans completed within 20 weeks. "
+        "**Key finding:** Hampshire’s rate fell from 75.4% in 2023 to 41.0% in "
+        "2024; England was 45.9% in 2024. **Why it matters:** The latest "
+        "movement warrants performance monitoring and review, but these "
+        "aggregate trends do not identify a cause."
+    )
 
     st.subheader("Hampshire vs England timeliness gap")
     st.caption(
@@ -368,6 +390,13 @@ if len(clean_datasets) == len(datasets):
     gap_fig.add_hline(y=0, line_color="black", line_width=1)
     gap_fig.update_layout(legend_title_text="")
     st.plotly_chart(gap_fig, use_container_width=True)
+    st.markdown(
+        "**What this shows:** Hampshire’s within-20-week rate minus England’s, in "
+        "percentage points. **Key finding:** The gap moved from −52.9 points in "
+        "2019 to +26.3 in 2023, then −4.9 in 2024. **Why it matters:** This "
+        "benchmark highlights changes in relative performance for review; "
+        "it does not explain why the gap changed."
+    )
 
     st.subheader("Timing of plans issued")
     st.caption(
@@ -422,6 +451,15 @@ if len(clean_datasets) == len(datasets):
         }
     )
     st.plotly_chart(timing_fig, use_container_width=True)
+    st.markdown(
+        "**What this shows:** Published timing-band shares for 2023–2024. "
+        "**Key finding:** In Hampshire, the within-20-week share fell from 75.4% "
+        "to 41.0%, while the 20-weeks-to-one-year share rose from 24.6% to "
+        "58.8%; England’s over-one-year share rose from 5.1% to 7.2%. "
+        "**Why it matters:** The distribution adds context for service review "
+        "beyond the headline rate; observed shifts do not establish causes. "
+        "England’s 2023 published bands total 99.2% and remain unadjusted."
+    )
 
     st.subheader("Combined annual figures (2019–2024)")
     display_comparison = comparison.rename(
