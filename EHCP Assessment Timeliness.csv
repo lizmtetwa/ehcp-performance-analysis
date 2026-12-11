@@ -1,0 +1,13 @@
+﻿time_period,time_identifier,geographic_level,country_code,country_name,region_code,region_name,new_la_code,old_la_code,la_name,breakdown_topic,breakdown,plans_issued_den,plans_issued_den_ex,plans_issued_within_20_weeks,plans_issued_20_weeks_ex,pc_plans_issued_within_20_weeks,PC_plans_issued_20_weeks_ex,plans_issued_gt20weeks_ltYear,plans_issued_gt20weeks_ltYear_ex,pc_plans_issued_gt20weeks_ltYear,PC_plans_issued_gt20weeks_ltYear_ex,plans_issued_gt_1_year,plans_issued_gt_1_year_ex,pc_plans_issued_gt_1_year,PC_plans_issued_gt_1_year_ex
+2019,Calendar year,National,E92000001,England,,,,,,All EHC plans issued,All EHC plans issued,53327,49519,31313,29895,58.7,60.4,x,x,x,x,x,x,x,x
+2019,Calendar year,Local authority,E92000001,England,E12000008,South East,E10000014,850,Hampshire,All EHC plans issued,All EHC plans issued,978,955,57,56,5.8,5.9,x,x,x,x,x,x,x,x
+2020,Calendar year,National,E92000001,England,,,,,,All EHC plans issued,All EHC plans issued,59097,54175,32863,31446,55.6,58,x,x,x,x,x,x,x,x
+2020,Calendar year,Local authority,E92000001,England,E12000008,South East,E10000014,850,Hampshire,All EHC plans issued,All EHC plans issued,1543,1534,24,23,1.6,1.5,x,x,x,x,x,x,x,x
+2021,Calendar year,National,E92000001,England,,,,,,All EHC plans issued,All EHC plans issued,61269,57196,35470,34249,57.9,59.9,x,x,x,x,x,x,x,x
+2021,Calendar year,Local authority,E92000001,England,E12000008,South East,E10000014,850,Hampshire,All EHC plans issued,All EHC plans issued,2302,2291,367,358,15.9,15.6,x,x,x,x,x,x,x,x
+2022,Calendar year,National,E92000001,England,,,,,,All EHC plans issued,All EHC plans issued,65512,62108,31226,30536,47.7,49.2,x,x,x,x,x,x,x,x
+2022,Calendar year,Local authority,E92000001,England,E12000008,South East,E10000014,850,Hampshire,All EHC plans issued,All EHC plans issued,2623,2589,1187,1182,45.3,45.7,x,x,x,x,x,x,x,x
+2023,Calendar year,National,E92000001,England,,,,,,All EHC plans issued,All EHC plans issued,80945,76506,39784,38471,49.1,50.3,36404,33565,45,43.9,4118,3947,5.1,5.2
+2023,Calendar year,Local authority,E92000001,England,E12000008,South East,E10000014,850,Hampshire,All EHC plans issued,All EHC plans issued,2357,2357,1777,1777,75.4,75.4,579,579,24.6,24.6,1,1,0,0
+2024,Calendar year,National,E92000001,England,,,,,,All EHC plans issued,All EHC plans issued,90392,84866,41448,39407,45.9,46.4,42402,39168,46.9,46.2,6478,6230,7.2,7.3
+2024,Calendar year,Local authority,E92000001,England,E12000008,South East,E10000014,850,Hampshire,All EHC plans issued,All EHC plans issued,2340,2338,959,958,41,41,1377,1376,58.8,58.9,4,4,0.2,0.2

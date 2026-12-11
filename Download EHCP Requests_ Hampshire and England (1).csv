@@ -1,0 +1,15 @@
+﻿time_period,time_identifier,geographic_level,country_code,country_name,region_code,region_name,new_la_code,old_la_code,la_name,breakdown_topic,breakdown,request_source,request_type,request_outcome,request_count,request_percent
+2019,Calendar year,Local authority,E92000001,England,E12000008,South East,E10000014,850,Hampshire,All requests for EHC needs assessments,All requests for EHC needs assessments,Total,Total,Total,2038,x
+2019,Calendar year,National,E92000001,England,,,,,,All requests for EHC needs assessments,All requests for EHC needs assessments,Total,Total,Total,82329,x
+2020,Calendar year,Local authority,E92000001,England,E12000008,South East,E10000014,850,Hampshire,All requests for EHC needs assessments,All requests for EHC needs assessments,Total,Total,Total,1956,x
+2020,Calendar year,National,E92000001,England,,,,,,All requests for EHC needs assessments,All requests for EHC needs assessments,Total,Total,Total,75951,x
+2021,Calendar year,Local authority,E92000001,England,E12000008,South East,E10000014,850,Hampshire,All requests for EHC needs assessments,All requests for EHC needs assessments,Total,Total,Total,2379,x
+2021,Calendar year,National,E92000001,England,,,,,,All requests for EHC needs assessments,All requests for EHC needs assessments,Total,Total,Total,93302,x
+2022,Calendar year,Local authority,E92000001,England,E12000008,South East,E10000014,850,Hampshire,All requests for EHC needs assessments,All requests for EHC needs assessments,Total,Total,Total,3156,x
+2022,Calendar year,National,E92000001,England,,,,,,All requests for EHC needs assessments,All requests for EHC needs assessments,Total,Total,Total,114482,x
+2023,Calendar year,Local authority,E92000001,England,E12000008,South East,E10000014,850,Hampshire,All requests for EHC needs assessments,All requests for EHC needs assessments,Total,Total,Total,3485,x
+2023,Calendar year,National,E92000001,England,,,,,,All requests for EHC needs assessments,All requests for EHC needs assessments,Total,Total,Total,138242,x
+2024,Calendar year,Local authority,E92000001,England,E12000008,South East,E10000014,850,Hampshire,All requests for EHC needs assessments,All requests for EHC needs assessments,Total,Total,Total,3932,x
+2024,Calendar year,National,E92000001,England,,,,,,All requests for EHC needs assessments,All requests for EHC needs assessments,Total,Total,Total,154489,x
+2025,Calendar year,Local authority,E92000001,England,E12000008,South East,E10000014,850,Hampshire,All requests for EHC needs assessments,All requests for EHC needs assessments,Total,Total,Total,4159,x
+2025,Calendar year,National,E92000001,England,,,,,,All requests for EHC needs assessments,All requests for EHC needs assessments,Total,Total,Total,162702,x
