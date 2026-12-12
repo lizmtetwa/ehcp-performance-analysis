@@ -2,6 +2,8 @@
 
 Integrated Streamlit dashboard for comparing Hampshire and England EHCP assessment requests with plans issued within 20 weeks.
 
+[Open the live dashboard](https://ehcp-performance-analysis-lrmr8n3ecwjmbsp3vntfrm.streamlit.app/)
+
 ## Dashboard features
 
 The dashboard includes five visualisations:
@@ -32,6 +34,7 @@ app.py                              Streamlit dashboard
 data/                               Department for Education source CSVs
 src/ehcp_performance/analysis.py    Cleaning, validation, and analysis
 tests/                              Automated analysis tests
+docs/methodology.md                 Data selection, calculations, and validation
 docs/findings-and-recommendations.md
                                     Findings, recommendations, and limitations
 images/                             Dashboard screenshot captures
@@ -39,6 +42,7 @@ pyproject.toml                      Package metadata and dependencies
 ```
 
 See the [findings and recommendations](docs/findings-and-recommendations.md) for the detailed interpretation and limitations.
+See the [methodology](docs/methodology.md) for the data selection, calculations, and validation approach.
 
 ## Final styled screenshots
 
@@ -53,7 +57,8 @@ See the [findings and recommendations](docs/findings-and-recommendations.md) for
 - `data/ehcp.csv` - EHCP assessment requests, 2019–2025.
 - `data/timeliness_20_week.csv` - EHCP assessment timeliness, 2019–2024.
 - `src/ehcp_performance/analysis.py` - dataset-specific selection, cleaning and validation.
-- `docs/findings-and-recommendations.md` - observed findings, recommendations and interpretation limits.
+- `docs/methodology.md` - data selection, calculations, and validation details.
+- `docs/findings-and-recommendations.md` - observed findings, recommendations, and interpretation limits.
 
 The two source datasets remain separate. The analysis selects the annual all-total rows for Hampshire and England, validates one row per year and geography, and joins the cleaned figures on year and geography using a one-to-one relationship. England is the national total and includes Hampshire; the two geographies are compared, never added together. Direct comparisons are limited to 2019–2024. The 2025 requests are shown separately because the timeliness source ends in 2024.
 

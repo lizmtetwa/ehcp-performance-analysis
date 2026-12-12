@@ -1,5 +1,7 @@
 # EHCP performance: findings and recommendations
 
+This document summarizes the descriptive findings from the supplied Department for Education annual extracts. See the [methodology](methodology.md) for data selection, calculations, and validation details.
+
 ## Scope and method
 
 This analysis uses the supplied Department for Education annual extracts:
@@ -25,6 +27,7 @@ Each dataset is cleaned and validated independently. Annual figures are joined o
 - **Assessment demand:** Hampshire's EHCP assessment requests increased from 2,038 in 2019 to 3,932 in 2024, a 92.9% increase (approximately 93%). England's count increased from 82,329 to 154,489 over the same period.
 - **Timeliness:** Hampshire's proportion of plans issued within 20 weeks decreased from 75.4% in 2023 to 41.0% in 2024, a decline of 34.4 percentage points. The longer comparison is 5.8% in 2019 to 41.0% in 2024; England moved from 58.7% to 45.9%.
 - In 2024, Hampshire's rate was 4.9 percentage points below England's (41.0% versus 45.9%).
+- **Timing bands:** Published timing-band data is available for 2023–2024. For Hampshire in 2024, 41.0% of plans were issued within 20 weeks, 58.8% over 20 weeks to one year, and 0.2% over one year.
 - The two series measure different stages: requests received and plans issued. Annual aggregate figures do not link individual requests to later plan outcomes and cannot establish that demand caused timeliness changes.
 - The 2025 extract reports demand only. It does not support a 2025 comparison of timeliness.
 
@@ -38,6 +41,13 @@ Each dataset is cleaned and validated independently. Annual figures are joined o
 
 ## Data checks and limitations
 
-The dashboard requires the expected DfE columns and annual coverage for both Hampshire and England. It rejects duplicate year/geography keys rather than aggregating them, checks count ranges and verifies the published within-20-week percentages against the supplied counts and denominator (allowing rounding). The source data is annual and descriptive; it does not explain changes, provide uncertainty estimates, or permit causal conclusions.
+The dashboard checks required columns, reporting years, geography labels, annual key uniqueness, non-negative whole-number counts, within-20-week counts against plans issued, and the published percentage against the count ratio (allowing for rounding). Duplicate year/geography rows are rejected rather than summed. Suppressed or unused source fields are not imputed. The source data is annual and descriptive; it does not explain changes, provide uncertainty estimates, or permit causal conclusions.
 
-England's published EHCP timing-band percentages for 2023 total 99.2%, leaving an unexplained difference of 0.8 percentage points. The published values have been retained without adjustment or normalization.
+England's published EHCP timing-band percentages for 2023 total 99.2%, leaving an unexplained difference of 0.8 percentage points. The published values have been retained without adjustment or normalization. The source does not establish the reason for the difference.
+
+## Future Improvements
+
+- Refresh the dashboard when new official Department for Education EHCP statistics become available, and rerun the validation checks.
+- Incorporate additional timeliness reporting years when comparable data becomes available, documenting any changes in definitions or methodology.
+- Explore workforce capacity, assessment processing times and case-level journey data if appropriately governed datasets become available.
+- Consider extending the analysis to other local authorities to support wider geographical comparisons.
